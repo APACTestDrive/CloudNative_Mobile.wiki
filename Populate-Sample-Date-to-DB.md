@@ -1,0 +1,1 @@
+This page shows how to initialize sample data to DB
